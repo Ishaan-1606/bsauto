@@ -8,8 +8,8 @@
  *      (Chrome may ask you to type "allow pasting" first)
  *
  * A panel appears in the top-right with a live counter and a STOP button.
- * Unliking is permanent. Instagram rate-limits bulk actions: if the counter
- * stops going up or you see "Try again later", stop and resume in a few hours.
+ * Unliking is permanent. Instagram rate-limits bulk actions: on "Try again later"
+ * the script waits RATE_LIMIT_WAIT (1 h) and resumes on its own.
  */
 (async () => {
   // ---------- settings ----------

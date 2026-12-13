@@ -50,5 +50,5 @@ Gaps are in milliseconds. If Instagram starts warning you, make the gaps and pau
 
 ## Other scripts here
 
-- `remove_reposts.py`: a slower, Playwright-based version for scheduled daily runs. See `README.md`.
-- `insta-unlike.js`: bulk-unlikes posts from *Your activity → Likes*. Paste it into the console on that page.
+- `remove_reposts.py`: a slower, Playwright-based version for scheduled daily runs. See [`README.md`](README.md).
+- [`../likes/insta-unlike.js`](../likes/insta-unlike.js): bulk-unlikes posts from *Your activity → Likes*. See [`../likes/README.md`](../likes/README.md).
