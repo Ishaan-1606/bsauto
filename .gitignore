@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# login session and run state: never commit
+ig_profile/
+progress.json
+remove_reposts.log
+debug/
